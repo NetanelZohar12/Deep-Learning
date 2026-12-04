@@ -9,7 +9,7 @@ This repository contains Jupyter notebooks with mathematical derivations, code, 
 | Assignment | Topic | Notebook |
 | --- | --- | --- |
 | HW1 | Deriving the gradients of the sigmoid and tanh activation functions | [HW1.ipynb](HW1.ipynb) |
-| HW4 | Reading street numbers with a CNN on SVHN | [Notebook with practice solution](HW4/svhn_cnn_with_practice_solution.ipynb) · [Short version](HW4/svhn_cnn.ipynb) · [Report](HW4/report.pdf) |
+| HW4 | Reading street numbers with a CNN on SVHN | [Notebook](HW4/svhn_cnn.ipynb) · [Report](HW4/report.pdf) |
 
 ## Viewing the notebooks
 
