@@ -10,6 +10,7 @@ This repository contains Jupyter notebooks with mathematical derivations, code, 
 | --- | --- | --- |
 | HW1 | Deriving the gradients of the sigmoid and tanh activation functions | [HW1.ipynb](HW1.ipynb) |
 | HW2 | Training a single neuron with NumPy | [Notebook](HW2/HW2.ipynb) |
+| HW3 | Classifying handwritten digits with PyTorch on MNIST | [Notebook](HW3/HW3.ipynb) |
 | HW4 | Reading street numbers with a CNN on SVHN | [Notebook](HW4/svhn_cnn.ipynb) · [Report](HW4/report.pdf) |
 | HW5 | Transfer learning with ResNet18 on SVHN | [Notebook](HW5/transfer_learning.ipynb) · [Report](HW5/report.pdf) |
 
