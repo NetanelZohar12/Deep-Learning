@@ -13,6 +13,7 @@ This repository contains Jupyter notebooks with mathematical derivations, code, 
 | HW3 | Classifying handwritten digits with PyTorch on MNIST | [Notebook](HW3/HW3.ipynb) |
 | HW4 | Reading street numbers with a CNN on SVHN | [Notebook](HW4/svhn_cnn.ipynb) · [Report](HW4/report.pdf) |
 | HW5 | Transfer learning with ResNet18 on SVHN | [Notebook](HW5/transfer_learning.ipynb) · [Report](HW5/report.pdf) |
+| HW6 | Forecasting hourly electricity load with LSTM and GRU | [Notebook](HW6/HW6.ipynb) · [Report](HW6/report.pdf) |
 
 ## Viewing the notebooks
 
